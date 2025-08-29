@@ -1,0 +1,361 @@
+
+
+
+                 
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 3px;
+    padding: 0px;
+    height: 100%;
+    
+    
+  }
+
+
+
+
+
+
+    /* CATALOGO */
+
+   
+
+       
+
+    .titulo {
+        text-align: center;
+      
+        
+        margin-bottom: 10px;
+        margin-top: 1px ;
+        color: #555;
+        font-size: medium;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        
+      }
+    
+          
+    
+    
+    
+      .titulo h1 {
+        margin-right: 123px;
+    
+        margin-top: 1px;
+        margin-bottom: -80px;
+      }
+      .categoria {
+        margin: 20px 0px;
+        
+      }
+      .producto {
+        border: 1px solid #7f7e7e;
+        padding: 8px;
+        margin: 11px;
+        display: inline-block;
+        width: 230px;
+        text-align: center;
+        cursor: pointer;
+      }
+      .producto img {
+        max-width: 100%;
+        height: auto;
+      }
+    
+    
+    
+      
+      
+    
+    
+    
+    
+    
+    
+    #filtroCategorias {
+    width: 250px; /* Ancho del filtro */
+    height: 35px;
+    margin-right: 109px; /* Espacio entre el filtro y el catálogo */
+    margin-left: 1000px;
+    margin-bottom: 10px;
+    margin-top: 160px;
+    
+    border-radius: 7px;
+    border-color: #090808;
+    
+    }
+    
+    
+    
+    
+    
+    #catalogo {
+    flex-grow: 100; /* Pertir que el catálogo ocupe el espacio restante */
+    margin-top: 60px;
+    margin-bottom: 10px;
+    margin: 110px;
+    
+    
+     
+    }
+    
+    
+    
+    
+    .detalles {
+    border: 1px solid #ddd9d9;
+    padding: 20px;
+    margin-top: 20px;
+    display: none; /* Inicialmente oculto */
+    }
+    
+    .menu {
+    color: rgb(241, 241, 245);
+    }
+    
+    .item {
+    color: blue;
+    }
+    
+    
+    .producto:hover {
+        transform: scale(1.08); /* Aumenta el tamaño del producto al pasar el mouse */
+        transition: transform 0.3s; /* Transición suave */
+    }
+    
+    .producto.active {
+        background-color: #f8f3f3; /* Cambia el color de fondo cuando está activo */
+    }
+    
+                    /* detalles de cada productos */
+                        
+    .detalles {
+        border: 4px solid #e0dfdf; /* Aumenta el grosor del borde */
+        border-radius: 13px; /* Bordes redondeados */
+        padding: 65px;
+        margin-top: 49px;
+        background-color: #f6f6f6; /* Fondo blanco para el área de detalles */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidad */
+        display: none; /* Inicialmente oculto */
+        transition: all 0.3s ease; /* Transición suave */
+    
+        margin: 130px;
+    }
+    
+    
+    
+    #imgPrincipal {
+      margin-top: 30px;
+      margin-left: 300px;
+      width: 100%; /* Ajusta la imagen al ancho del contenedor */
+      height: 450px; /* Ajusta la imagen al alto del contenedor */
+      object-fit: cover; /* Cubre el área del contenedor sin distorsionar */
+  }
+      
+    
+    
+    
+    
+    .detalles h2 {
+        color: #534e4e; /* Color del título */
+        margin-bottom: 10px; /* Espacio debajo del título */
+        margin-left: 373px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    
+    .detalles p {
+        color: #555; /* Color del texto */
+        line-height: 1.5; /* Espaciado entre líneas */
+        text-align: justify; /* Justifica el texto */
+        margin-left: 500px;
+        margin-bottom: 20px;
+    }
+    
+    #descripcion {
+      margin-left: 0%;
+      margin-right: 20px;
+      text-align: center;
+      margin-top: 30px;
+      
+    }
+    
+    #precio {
+        color: #333;
+        margin-top: 50px;
+        margin-left: 0%;
+        margin-right: 20px;
+        text-align: center;
+    }
+    
+    #talles {
+        margin-top: 50px;
+        color: #333;
+        margin-top: 50px;
+        margin-left: 0%;
+        margin-right: 20px;
+        text-align: center;
+    }
+    
+    
+    .detallesproductos {
+        max-width: 300px; /* Asegura que la imagen no exceda el ancho */
+        
+        height: auto; /* Mantiene la proporción de la imagen */
+        border-radius: 5px; /* Bordes redondeados para las imágenes */
+        margin: 10px 0; /* Espacio arriba y abajo de la imagen */
+    }
+    
+    
+      
+    #imagenesAdicionales {
+        display: flex; /* Usar flexbox para las imágenes adicionales */
+        flex-wrap: wrap; /* Permitir que las imágenes se ajusten en múltiples líneas */
+        justify-content: center; /* Centrar las imágenes en el contenedor */
+    }
+    
+    #imagenesAdicionales img {
+        max-width: 300px; /* Tamaño de las imágenes adicionales */
+        height: auto; /* Mantener proporción */
+        
+        margin: 10px; /* Espacio entre imágenes */
+        border-radius: 8px; /* Bordes redondeados */
+    }
+    
+    
+    
+    
+    #btnVolver {
+        margin-top: 800px; /* Espacio arriba del botón */
+        margin-left: 500px;
+        align-self: center; /* Centra el botón horizontalmente en el contenedor */
+        align-self: center; /* Centra el botón horizontalmente en el contenedor */
+        color: #f7f7f6; /* Color del texto del botón */
+        background-color: #0a289f; /* Fondo del botón */
+        border: none; /* Sin borde */
+        padding: 10px 20px; /* Espaciado interno */
+        border-radius: 5px; /* Bordes redondeados */
+        cursor: pointer; /* Cambia el cursor al pasar por encima */
+        transition: background-color 0.3s; /* Transición suave para el fondo */
+        font-size: 13px;
+    }
+    
+    #btnVolver:hover {
+        background-color: #6592ee; /* Cambia el fondo al pasar el mouse */
+    }
+    
+
+    
+#btnContactanos {
+  display: inline-block; /* Para que se comporte como un botón */
+  margin-top: 40px; /* Espacio superior */
+  margin-left: 345px;
+  padding: 10px 20px; /* Espaciado interno */
+  color: #f7f7f6; /* Color del texto */
+  background-color: #0a289f; /* Color de fondo */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados */
+  text-decoration: none; /* Sin subrayado */
+  font-size: 13px; /* Tamaño de fuente */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+  transition: background-color 0.3s; /* Transición suave para el fondo */
+}
+
+#btnContactanos:hover {
+  background-color: #6592ee; /* Color de fondo al pasar el mouse */
+}
+
+
+
+
+    
+
+     /* WHATSAPP FLOTANTE */
+
+   
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+}
+.whatsapp-float a {
+  display: block;
+  width: 55px;
+  height: 54px;
+  background-color: #25D366; /* Color de WhatsApp */
+  border-radius: 50%;
+  text-align: center;
+  line-height: 60px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-float a img {
+  width: 30px; /* Ajusta el tamaño del ícono */
+  height: 50px;
+}
+
+
+      /* FOOTER */
+
+     
+
+
+footer {
+  background-color: rgb(4, 4, 4);;
+  color: #fff;
+  padding: 40px 0px;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 0px;
+  
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+  
+}
+ .footer-container h3 {
+  font-size: 27px;
+  
+ }
+
+.footer-container > div {
+  flex: 1;
+  padding: 15px;
+}
+
+.footer-links ul {
+  list-style-type: none;
+  padding: 40px;
+  font-size: 17px;
+
+ 
+}
+
+.footer-links a, .footer-legal a {
+  color: #4534fa;
+  text-decoration: none;
+  display: block; /* Esto hará que cada enlace ocupe una línea completa */
+  margin-bottom: 5px; /* Espacio entre los enlaces verticalmente */
+ 
+ 
+
+
+}
+
+.footer-links a:hover, .footer-legal a:hover {
+  text-decoration: underline;
+}
+
+
+.footer .footer-contact p  {
+  margin-bottom: 10px;
+}
+
+
+
+

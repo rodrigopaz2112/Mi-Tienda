@@ -1,0 +1,271 @@
+
+
+
+
+{
+    "categorias": [
+      {
+        
+        "nombre": "HOMBRE",
+        "productos": [
+          {
+            "id": 1,
+            "nombre": "GORRO RISK",
+            "precio": 20000,
+            "descripcion": "Gorro de color beige clasico para hombres",
+            
+            
+           
+
+
+            "imagen": "IMG/accesoriosH/accesorios1.webp",
+            "imagenes": [
+
+             "IMG/accesoriosH/accesorios1.1.webp",
+             "IMG/accesoriosH/accesorios1.2.webp"
+             ],
+
+
+             "talles": ["M", "L"]
+          },
+          {  
+            "id": 2,
+            "nombre": "RINONERA WEST",
+            "precio": 17999,
+            "descripcion": "Hecha en lona con forreria, con compartimento principal y un segundo compartimento delantero con solapa y abrojo.",
+
+            "imagen": "IMG/accesoriosH/accesorios2.webp",
+            "imagenes":  [
+
+              "IMG/accesoriosH/accesorios2.1.webp",
+              "IMG/accesoriosH/accesorios2.2.webp"
+              ],
+              "talles": [ "M", "L" ]
+          },
+          {
+            "id": 3,
+            "nombre": "GORRA BEND",
+            "precio": 21000,
+            "descripcion": "Gorra de gabardina color negro lavado, tiene un bordado en el frente y en el costado.",
+
+            "imagen": "IMG/accesoriosH/accesorios3.webp",
+            "imagenes":  [
+
+              "IMG/accesoriosH/accesorios3.1.webp",
+              "IMG/accesoriosH/accesorios3.2.webp"
+              ],
+              "talles": ["M", "L"]
+          },
+          {
+            "id": 4,
+            "nombre": "MEDIAS HADE",
+            "precio": 7000,
+            "descripcion": "Medias 3/4 color blancas que tienen toda la honda del verano ",
+
+            "imagen": "IMG/accesoriosH/accesorios4.webp",
+            "imagenes":  [
+
+              "IMG/accesoriosH/accesorios4.1.webp",
+              "IMG/accesoriosH/accesorios4.2.webp"
+              ],
+              "talles": ["S", "M"]
+          },
+          
+            {
+              "id": 5,
+              "nombre": "PACK SOQUETE NIZA",
+              "precio": 5000,
+              "descripcion": "Soquete colore rosa y rojo con un perfecto calze para nuetros calzados ",
+              
+              "imagen": "IMG/accesoriosH/accesorios5.webp",
+              "imagenes": [
+  
+               "IMG/accesoriosH/accesorios5.1.webp",
+               "IMG/accesoriosH/accesorios5.2.webp"
+               ],
+               "talles": ["S", "M"]
+            },
+            {
+              "id": 6,
+              "nombre": "GORRO KOOKS",
+              "precio": 14000,
+              "descripcion": "Gorro color gris claro tejido super fachero  ",
+
+
+
+              "imagen": "IMG/accesoriosH/accesorios6.webp",
+              "imagenes":  [
+  
+                "IMG/accesoriosH/accesorios6.1.webp",
+                "IMG/accesoriosH/accesorios6.2.webp"
+                
+                ],
+                "talles": ["M", "L"]
+            },
+            {
+              "id": 7,
+              "nombre": "CINTURON BOND",
+
+              "precio": 18000,
+              "descripcion": "Cinturón hecho con soga trenzada de poliéster y hebilla de metal.",
+
+
+              "imagen": "IMG/accesoriosH/accesorios7.webp",
+              
+              "imagenes":  [
+  
+              "IMG/accesoriosH/accesorios7.1.webp",
+              
+               "IMG/accesoriosH/accesorios7.2.webp"
+                
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 8,
+              "nombre": "BILLETERA CROSS",
+              "precio": 19500,
+              "descripcion": "billetera de cuero, color camel que le queda bárbaro, y nuestro oso dándole el toque que nadie más le puede dar.",
+
+              "imagen": "IMG/accesoriosH/accesorios8.webp",
+              "imagenes":  [
+  
+                "IMG/accesoriosH/accesorios8.1.webp",
+                "IMG/accesoriosH/accesorios8.2.webp"
+                ],
+                "talles": ["M"]
+            }
+          ]
+        
+      },
+     
+      
+      {   
+      "nombre": "MUJER",
+      "productos": [
+        {
+          "id": 1,
+          "nombre": "BAG PILI",
+          "precio": 30000,
+          "descripcion": "Bolso de gabardina con correderas super comodo y amplio",
+
+          "imagen": "IMG/accesoriosM/accesorios1.webp",
+          "imagenes": [
+
+           "IMG/accesoriosM/accesorios1.1.webp",
+           "IMG/accesoriosM/accesorios1.1.webp"
+           ],
+           "talles": ["M", "L", "XL"]
+        },
+        {
+          "id": 2,
+          "nombre": "Balerina Básica",
+          "precio": 3600,
+          "descripcion": "Balerina básica color.80% Algodón - 3% Poliamida - 5% Elastano - 12% Elastano",
+
+          "imagen": "IMG/accesoriosM/accesorios2.webp",
+          "imagenes":  [
+
+            "IMG/accesoriosM/accesorios2.1.webp",
+            "IMG/accesoriosM/accesorios2.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 3,
+          "nombre": "KIMONO LARUSI RAYAS",
+          "precio": 19500,
+          "descripcion": "Kimono rayado de mangas cortas con flecos",
+
+
+          "imagen": "IMG/accesoriosM/accesorios3.jpg",
+          "imagenes":  [
+
+            "IMG/accesoriosM/accesorios3.1.jpg",
+            "IMG/accesoriosM/accesorios3.2.jpg"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 4,
+          "nombre": "PASHMINA LIZICA",
+          "precio": 6000,
+          "descripcion": "Pashmina de tela satinada con flecos Composición: 100% Poliéster",
+
+
+
+
+          "imagen": "IMG/accesoriosM/accesorios4.jpg",
+          "imagenes":  [
+
+            "IMG/accesoriosM/accesorios4.1.jpg",
+            "IMG/accesoriosM/accesorios4.2.jpg"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        
+          {
+            "id": 5,
+            "nombre": "MOCHILA IGNACIA",
+            "precio": 4000,
+            "descripcion": "MOCHILA DE PU CON BOLSILLOS DELANTEROS Y BOLSILLO EN INTERIOR.",
+
+            
+            "imagen": "IMG/accesoriosM/accesorios5.jpg",
+            "imagenes": [
+
+             "IMG/accesoriosM/accesorios5.1.jpg",
+             "IMG/accesoriosM/accsorios5.2.png"
+             ],
+             "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 6,
+            "nombre": "CINTURON CLASICO",
+            "precio": 16000,
+            "descripcion": " Cinturon en PU con hebilla metálica",
+
+
+            "imagen": "IMG/accesoriosM/accesorios6.webp",
+            "imagenes":  [
+
+              "IMG/accesoriosM/accesorios6.1.webp",
+              "IMG/accesoriosM/accesorios6.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 7,
+            "nombre": "CAP BAHIA",
+            "precio": 24000,
+            "descripcion": " gorra de gabardina! Perfecta para esos días de sol o simplemente para añadir un poco de estilo a tu outfit.",
+
+
+            "imagen": "IMG/accesoriosM/accesorios7.webp",
+            "imagenes":  [
+
+              "IMG/accesoriosM/accesorios7.1.webp",
+              "IMG/accesoriosM/accesorios7.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 8,
+            "nombre": "BUFANDON NUBE",
+            "precio": 19500,
+            "descripcion": "Bufandon de lana sintetica con puntas desflecadas.",
+            "imagen": "IMG/accesoriosM/accesorios8.webp",
+            "imagenes":  [
+
+              "IMG/accesoriosM/accesorios8.1.webp",
+              "IMG/accesoriosM/accesorios8.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          }
+        ]
+      
+    }
+
+    
+]
+}

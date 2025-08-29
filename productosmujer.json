@@ -1,0 +1,643 @@
+
+
+
+
+{
+    "categorias": [
+      {
+        
+        "nombre": "blusas y Camisas",
+        "productos": [
+          {
+            "id": 1,
+            "nombre": "CAMISA HERMES",
+            "precio": 38000,
+            "descripcion": "Camisa lisa con pinza en espalda, con botones y costuras a tono.La modelo mide 1,70m y usa talle 1.",
+
+
+            "imagen": "IMG/camisasM/camisa1.webp",
+            "imagenes": [
+
+             "IMG/camisasM/camisa1.1.webp",
+             "IMG/camisasM/camisa1.2.webp"
+             ],
+             "talles": ["S", "M", "L", "XL"]
+          },
+          {  
+            "id": 2,
+            "nombre": "CAMISA ROMEO",
+            "precio": 37999,
+            "descripcion": " Camisa de lino ancha, mangas cortas con hombros caidos, botones y costuras a tono.La modelo mide 1,70m.",
+
+            "imagen": "IMG/camisasM/camisa2.webp",
+            "imagenes":  [
+
+              "IMG/camisasM/camisa2.1.webp",
+              "IMG/camisasM/camisa2.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 3,
+            "nombre": "BLUSA WANDA",
+            "precio": 55000,
+            "descripcion": "Blusa de lino, sin mangas con hombros caidos, escote en V y diseño de rayas verticales.La modelo mide 1,70m.",
+
+
+            "imagen": "IMG/camisasM/camisa3.webp",
+            "imagenes":  [
+
+              "IMG/camisasM/camisa3.1.webp",
+              "IMG/camisasM/camisa3.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 4,
+            "nombre": "BLUSA JUVIA",
+            "precio": 22000,
+            "descripcion": "• Blusa de lurex, elastizada con mangas princesa y cuello redondo.",
+
+            "imagen": "IMG/camisasM/camisa4.webp",
+            "imagenes":  [
+
+              "IMG/camisasM/camisa4.1.webp",
+              "IMG/camisasM/camisa4.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          
+            {
+              "id": 5,
+              "nombre": "CAMISACO PALAU",
+              "precio": 49000,
+              "descripcion": "Camisaco con tachas en frente, dos bolsillos frontales tipo sobres, costura y botones a tono.",
+              
+              "imagen": "IMG/camisasM/camisa5.webp",
+              "imagenes": [
+  
+               "IMG/camisasM/camisa5.1.jpeg",
+               "IMG/camisasM/camisa5.2.webp"
+               ],
+               "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 6,
+              "nombre": "CAMISA MILU",
+              "precio": 31000,
+              "descripcion": " Camisa con botones y costuras a tono, y escote en V.La modelo mide 1,70m y usa talle 1.",
+
+
+
+              "imagen": "IMG/camisasM/camisa6.webp",
+              "imagenes":  [
+  
+                "IMG/camisasM/camisa6.1.webp",
+                "IMG/camisasM/camisa6.2.webp"
+                
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 7,
+              "nombre": "BLUSA UALA",
+
+              "precio": 28000,
+              "descripcion": "Blusa con mangas cortas anchas, con espalda semi descubierta y tiras para atar.",
+
+
+              "imagen": "IMG/camisasM/camisa7.webp",
+              "imagenes":  [
+  
+                "IMG/camisasM/camisa7.1.webp",
+                "IMG/camisasM/camisa7.2.webp"
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 8,
+              "nombre": "BLUSA ZARA",
+              "precio": 10500,
+              "descripcion": " Blusa confeccionada en poplin,estampa animal print con manga globo y elàstico en puño.",
+
+              "imagen": "IMG/camisasM/camisa8.webp",
+              "imagenes":  [
+  
+                "IMG/camisasM/camisa8.1.webp",
+                "IMG/camisasM/camisa8.2.webp"
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            }
+          ]
+        
+      },
+     
+      
+      {   
+      "nombre": "Remeras",
+      "productos": [
+        {
+          "id": 1,
+          "nombre": "REMERA KATRINA",
+          "precio": 12000,
+          "descripcion": "Remera mangas cortas de algodón, con cuello redondo, tajo lateral y estampa frontal lovelanguage.",
+
+          "imagen": "IMG/remerasM/remera1.webp",
+          "imagenes": [
+
+           "IMG/remerasM/remera1.1.webp",
+           "IMG/remerasM/remera1.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 2,
+          "nombre": "Remera Boxi Fit",
+          "precio": 36000,
+          "descripcion": "Remera básica de corte boxy fit confeccionada en Jersey pesado 20/1, 100% algodón, sanforizado y anti-encogimiento", 
+
+          "imagen": "IMG/remerasM/remera2.webp",
+          "imagenes":  [
+
+            "IMG/remerasM/remera2.1.webp",
+            "IMG/remerasM/remera2.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 3,
+          "nombre": "REMERA CORFU",
+          "precio": 9500,
+          "descripcion": "Remera mangas cortas de algodón, con cuello redondo y estampa frontal.La modelo usa talle S.",
+
+
+          "imagen": "IMG/remerasM/remera3.webp",
+          "imagenes":  [
+
+            "IMG/remerasM/remera3.1.webp",
+            "IMG/remerasM/remera3 (2).webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 4,
+          "nombre": "REMERA VACANZE",
+          "precio": 9000,
+          "descripcion": " Remera mangas cortas de algodón, con cuello redondo y estampa frontal vacanze.",
+
+          "imagen": "IMG/remerasM/remera4.webp",
+          "imagenes":  [
+
+            "IMG/remerasM/remera4.1.webp",
+            "IMG/remerasM/remera4.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        
+          {
+            "id": 5,
+            "nombre": "REMERA QUEEN",
+            "precio": 9400,
+            "descripcion": "Remera crop de algodón, mangas cortas con cuello redondo y estampa frontal powerfull.",
+
+            
+            "imagen": "IMG/remerasM/remera5.webp",
+            "imagenes": [
+
+             "IMG/remerasM/remera5.1.webp",
+             "IMG/remerasM/remera5.2.webp"
+             ],
+             "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 6,
+            "nombre": "REMERON EXHIBITION",
+            "precio": 16000,
+            "descripcion": " Remera confeccionada en algodon, estampa cuadrados de rostro",
+
+
+            "imagen": "IMG/remerasM/remera6.webp",
+            "imagenes":  [
+
+              "IMG/remerasM/remera6.1.webp",
+              "IMG/remerasM/remera6.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 7,
+            "nombre": "REMERA UNUSUAL",
+            "precio": 12000,
+            "descripcion": "Remera de algodón, oversize crop con estampa frontal de mariposa.",
+
+
+            "imagen": "IMG/remerasM/remera7.webp",
+            "imagenes":  [
+
+              "IMG/remerasM/remera7.1.webp",
+              "IMG/remerasM/remera7.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 8,
+            "nombre": "REMERA TEO",
+            "precio": 10500,
+            "descripcion": " Remera mangas cortas de algodón, con tajo lateral y estampa frontal de 29.",
+            "imagen": "IMG/remerasM/remera8.webp",
+            "imagenes":  [
+
+              "IMG/remerasM/remera8.1.webp",
+              "IMG/remerasM/remera8.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          }
+        ]
+      
+    },
+
+     
+    { 
+    "nombre": "Pantalones y jeans",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "FLARE ELIOT",
+        "precio": 42000,
+        "descripcion":" Jean denim semi elastizado con localizado en piernas y ruedo desflecado.",
+
+        "imagen": "IMG/pantalonesyjeansM/pantalon1.webp",
+        "imagenes": [
+
+         "IMG/pantalonesyjeansM/pantalon1.1.webp",
+         "IMG/pantalonesyjeansM/pantalon1.2.webp"
+         ],
+         "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 2,
+        "nombre": "WIDE LEG WILL",
+        "precio": 35000,
+        "descripcion": " Wide leg denim rígido, tiro alto con roturas en rodillas, bolsillos falsos y pasacinto.",
+  
+        "imagen": "IMG/pantalonesyjeansM/pantalon2.webp",
+        "imagenes":  [
+
+          "IMG/pantalonesyjeansM/pantalon2.2.webp",
+          "IMG/pantalonesyjeansM/pantalon2.1.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 3,
+        "nombre": "WIDE LEG KARAMAT",
+
+        "precio": 38600,
+        "descripcion": "Jean wide leg rígido, diseño animal print.",
+
+        "imagen": "IMG/pantalonesyjeansM/pantalon3.webp",
+        "imagenes":  [
+
+          "IMG/pantalonesyjeansM/pantalon3.1.webp",
+          "IMG/pantalonesyjeansM/pantalon3.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 4,
+        "nombre": "CARGO GEMINI",
+        "precio": 49500,
+        "descripcion": "Pantalon cargo denim rigido doble bolsillo laterales , costuras a tono.", 
+
+  
+        "imagen": "IMG/pantalonesyjeansM/pantalon4.webp",
+        "imagenes":  [
+
+          "IMG/pantalonesyjeansM/pantalon4.1.webp",
+          "IMG/pantalonesyjeansM/pantalon4.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      
+        {
+          "id": 5,
+          "nombre": "SKINNY PRIZE",
+          "precio": 32000,
+          "descripcion": " Skinny tiro alto elastizado, con bigotes, pasacinto, boton y cierre; costura color marron. ",
+
+          "imagen": "IMG/pantalonesyjeansM/pantalon5.webp",
+          "imagenes": [
+
+           "IMG/pantalonesyjeansM/pantalon5.1.webp",
+           "IMG/pantalonesyjeansM/pantalon5.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 6,
+          "nombre": "STRAIGHT NORMAN",
+          "precio": 30900,
+          "descripcion":"Jean recto de tiro medio y elastizado. Roturas en frente y botamanga.",
+
+          "imagen": "IMG/pantalonesyjeansM/pantalon6.webp",
+          "imagenes":  [
+
+            "IMG/pantalonesyjeansM/pantalon6.1.webp",
+            "IMG/pantalonesyjeansM/pantalon6.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 7,
+          "nombre": "WIDE LEG MARIN",
+          "precio": 29500,
+          "descripcion": "Wide leg denim rígido, tiro medio con costuras a tono y bolsillos.",
+
+          "imagen": "IMG/pantalonesyjeansM/pantalon7.webp",
+          "imagenes":  [
+
+            "IMG/pantalonesyjeansM/pantalon7.1.webp",
+            "IMG/pantalonesyjeansM/pantalon7.2.webp"
+
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 8,
+          "nombre": "LEGGING MADONNA",
+          "precio": 28000,
+          "descripcion":" Leggin denim elastizado tiro alto, sin bolsillos frontales con tajo pequeño en botamanga.",
+          
+          "imagen": "IMG/pantalonesyjeansM/pantalon8.webp",
+          "imagenes":  [
+
+            "IMG/pantalonesyjeansM/pantalon8.1.webp",
+            "IMG/pantalonesyjeansM/pantalon8.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        }
+      ]
+    
+  },
+
+       
+  { 
+    "nombre": "Sweaters y Buzos",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "SWEATER SELVA",
+        "precio": 39000,
+        "descripcion":"Sweater tipo bremer doble hilo con cuello redondo, calce amplio y estampa de naturaleza.",
+
+
+        "imagen": "IMG/sweatersybuzosM/buzo1.webp",
+        "imagenes": [
+
+         "IMG/sweatersybuzosM/buzo1.1.webp",
+         "IMG/sweatersybuzosM/buzo1.2.webp"
+         ],
+         "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 2,
+        "nombre": "SWEATER URSULA",
+        "precio": 41000,
+        "descripcion": " Sweater con lurex y agujeros, de cuello redondo amplio.",
+  
+        "imagen": "IMG/sweatersybuzosM/buzo2.webp",
+        "imagenes":  [
+
+          "IMG/sweatersybuzosM/buzo2.1.webp",
+          "IMG/sweatersybuzosM/buzo2.2.webp"
+          
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 3,
+        "nombre": "SWEATER OSITO",
+
+        "precio": 35000,
+        "descripcion": " Sweater con puños, de cuello redonod y con tres osos bordados en frente.",
+
+        "imagen": "IMG/sweatersybuzosM/buzo3.webp",
+        "imagenes":  [
+
+          "IMG/sweatersybuzosM/buzo3.1.webp",
+          "IMG/sweatersybuzosM/buzo3.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 4,
+        "nombre": "SWEATER JACQUARD",
+
+        "precio": 33500,
+        "descripcion": "Sweater de akgodón con diseño rayado, de calce amplio con mangas 3/4.",
+
+        "imagen": "IMG/sweatersybuzosM/buzo4.webp",
+        "imagenes":  [
+
+          "IMG/sweatersybuzosM/buzo4.1.webp",
+          "IMG/sweatersybuzosM/buzo4.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      
+        {
+          "id": 5,
+          "nombre": "BUZO NASHVILLE",
+          "precio": 29000,
+          "descripcion": "Buzo de algodón con frisa, estampa en delandero 58 tennese",
+
+
+          "imagen": "IMG/sweatersybuzosM/buzo5.webp",
+          "imagenes": [
+
+           "IMG/sweatersybuzosM/buzo5.1.webp",
+           "IMG/sweatersybuzosM/buzo5.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 6,
+          "nombre": "BUZO TROPEZ",
+          "precio": 29900,
+          "descripcion":"Buzo de algodón semi elastizado, con puños, elástico en cintura y estampa ST. TROPEZ.",
+
+ 
+
+          "imagen": "IMG/sweatersybuzosM/buzo6.webp",
+          "imagenes":  [
+
+            "IMG/sweatersybuzosM/buzo6.1.webp",
+            "IMG/sweatersybuzosM/buzo6.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 7,
+          "nombre": "BUZO OSO PELUCHE",
+          "precio": 35500,
+          "descripcion": "Buzo de algodón con estampa frontal de pequeño peluche y frontal con gran peluche y texto, con puños y elástico en cintura.",
+
+          "imagen": "IMG/sweatersybuzosM/buzo7.webp",
+          "imagenes":  [
+
+            "IMG/sweatersybuzosM/buzo7.1.webp",
+            "IMG/sweatersybuzosM/buzo7.2.webp"
+
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 8,
+          "nombre": "BUZO DEKA",
+          "precio": 29500,
+          "descripcion":" Buzo de algodón con bordado en frente.Talle S",
+
+
+          "imagen": "IMG/sweatersybuzosM/buzo8.webp",
+          "imagenes":  [
+
+            "IMG/sweatersybuzosM/buzo8.1.webp",
+            "IMG/sweatersybuzosM/buzo8.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        }
+      ]
+    
+  },
+
+   
+  { 
+    "nombre": "Campera",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "CAMPERA JACOB",
+        "precio": 38000,
+        "descripcion":"Campera confeccionada en denim elastizado color gris oscuro. Posee 2 pequeños bolsillos delanteros con tapa.",
+
+        "imagen": "IMG/camperasM/campera1.webp",
+        "imagenes": [
+
+         "IMG/camperasM/campera1.1.webp",
+         "IMG/camperasM/campera1.2.webp"
+         ],
+         "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 2,
+        "nombre": "CAMPERA ARACAR",
+
+        "precio": 36000,
+        "descripcion": "Campera tipo puffer confecionada en matelase con cierre central a tono y bolsillos laterales",
+  
+        "imagen": "IMG/camperasM/campera2.webp",
+        "imagenes":  [
+
+          "IMG/camperasM/campera2.1.webp",
+          "IMG/camperasM/campera2.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 3,
+        "nombre": "BOMBER BALOON",
+
+        "precio": 45000,
+        "descripcion": "Bomber de paño liso, con cuello alto, puño y bolsillos.",
+
+
+        "imagen": "IMG/camperasM/campera3.webp",
+        "imagenes":  [
+
+          "IMG/camperasM/campera3.1.webp",
+          "IMG/camperasM/campera3.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 4,
+        "nombre": "CAMPERA AMIRA",
+
+        "precio": 70000,
+        "descripcion": " Campera confeccionada en cuerina , lleva por dentro piel. Tiene bolsillos laterales y botones a tono",
+
+        "imagen": "IMG/camperasM/campera4.webp",
+        "imagenes":  [
+
+          "IMG/camperasM/campera4.1.webp",
+          "IMG/camperasM/campera4.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      
+        {
+          "id": 5,
+          "nombre": "CAMPERA ELE",
+          "precio": 59000,
+          "descripcion": " Campera de ecocuero forrada, con cierre diagonal y bolsillos frontales.",
+
+
+          "imagen": "IMG/camperasM/campera5.webp",
+          "imagenes": [
+
+           "IMG/camperasM/campera5.1.webp",
+           "IMG/camperasM/campera5.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 6,
+          "nombre": "CAMPERA REMEI",
+          "precio": 46000,
+          "descripcion":"Campera de paño con bolsillos delante y botones metalizados",
+
+          "imagen": "IMG/camperasM/campera6.webp",
+          
+          "imagenes":  [
+
+            "IMG/camperasM/campera6.1.webp",
+            "IMG/camperasM/campera6.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 7,
+          "nombre": "CAMPERA KAMPER",
+          "precio": 60000,
+          "descripcion": " Campera puffer con diseño tejido trenzado y capucha",
+
+          "imagen": "IMG/camperasM/campera7.webp",
+          "imagenes":  [
+
+            "IMG/camperasM/campera7.1.webp",
+            "IMG/camperasM/campera7.2.webp"
+
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 8,
+          "nombre": "CAMPERA COSMIC",
+          "precio": 49999,
+          "descripcion":" Campera denim rígida de cuello alto, con desflecado en cuello, hombros, puños y zona baja, con botones",
+
+          "imagen": "IMG/camperasM/campera8.webp",
+          "imagenes":  [
+
+            "IMG/camperasM/campera8.1.webp",
+            "IMG/camperasM/campera8.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        }
+      ]
+    
+  }
+
+   
+    ]
+  }

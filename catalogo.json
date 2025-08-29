@@ -1,0 +1,665 @@
+
+
+
+{
+    "categorias": [
+      {
+        
+        "nombre": "Camisas",
+        "productos": [
+          {
+            "id": 1,
+            "nombre": "Camisa Eros",
+            "precio": 55000,
+            "descripcion": "La camisa Eros es la camisa que va con todo lo que sea verano, porque está hecha de 50% algodón y 50% lino, la mejor combinación para enfrentar el calor, además de que es calce regular, así deja pasar el vientito veraniego ",
+
+            "imagen": "IMG/camisas/camisa1.webp",
+            "imagenes": [
+
+             "IMG/camisas/camisa1.1.webp",
+             "IMG/camisas/camisa1.2.webp"
+             ],
+             "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 2,
+            "nombre": "Camisa Asos",
+            "precio": 54000,
+            "descripcion": "Camisa hecha de fibrana con calce oversize.La camisa Asos es la clásica camisa lisa perfecta para que no se te pegue a la piel,Nuestro modelo, Segundo, mide 1,77 mts. y usa talle M..",
+ 
+
+            "imagen": "IMG/camisas/camisa2.webp",
+            "imagenes":  [
+
+              "IMG/camisas/camisa2.1.webp",
+              "IMG/camisas/camisa2.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 3,
+            "nombre": "Camisa Bakar",
+            "precio": 55000,
+            "descripcion": "Camisa confeccionada en bambula. 100% algodón. Su tela es fresca y liviana.Perfecta  tanto para el día como para la noche. Esta camisa la tenes que tener si o si para año nuevo. El modelo mide 1.88 y usa talle XL",
+
+            "imagen": "IMG/camisas/camisa3.webp",
+            "imagenes":  [
+
+              "IMG/camisas/camisa3.1.webp",
+              "IMG/camisas/camisa3.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 4,
+            "nombre": "Camisa Jaden",
+            "precio": 60000,
+            "descripcion": "Camisa confeccionada en bambula. 100% algodón. Su tela es fresca y liviana.Perfecta  tanto para el día como para la noche. Esta camisa la tenes que tener si o si para año nuevo.El modelo, Santiago, mide 1,83 m y usa talle L.",
+
+
+
+            "imagen": "IMG/camisas/camisa4.webp",
+            "imagenes":  [
+
+              "IMG/camisas/camisa4.1.webp",
+              "IMG/camisas/camisa4.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          
+            {
+              "id": 5,
+              "nombre": "Camisa Chalamet",
+              "precio": 75000,
+              "descripcion": "Hecha de 50% algodón y 50% lino, la mejor combinación para enfrentar una salida, por su calce regular. Este verano la matás si o si.El modelo mide 1,77 mts y usa talle M ",
+
+              
+              "imagen": "IMG/camisas/camisa5.webp",
+              "imagenes": [
+  
+               "IMG/camisas/camisa5.1.webp",
+               "IMG/camisas/camisa5.2.webp"
+               ],
+               "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 6,
+              "nombre": "Camisa Bulgaro",
+              "precio": 55000,
+              "descripcion": "Camisa hecha de fibrana con estampado y calce oversize. Nuestro modelo, Segundo, mide 1,77 mts. y usa talle M.contactanos para eligir el talle que mejor te vista  ",
+
+
+              "imagen": "IMG/camisas/camisa6.webp",
+              "imagenes":  [
+  
+                "IMG/camisas/camisa6.1.webp",
+                "IMG/camisas/camisa6.2.webp"
+                
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 7,
+              "nombre": "Camisa Jungle",
+              "precio": 57000,
+              "descripcion": "Camisa hecha de fibrana con estampado y calce oversize.El modelo, Segundo, mide 1,77 mts. y usa talle M.podes encontrarlas en distintos talles",
+
+
+              "imagen": "IMG/camisas/camisa7.webp",
+              "imagenes":  [
+  
+                "IMG/camisas/camisa7.1.webp",
+                "IMG/camisas/camisa7.2.webp"
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            },
+            {
+              "id": 8,
+              "nombre": "Camisa Classy",
+              "precio": 52500,
+              "descripcion": "Camisa blanca confeccionada en polín con calce slim fit.Che, la gente se sigue casando? Ni idea, pero si tenés un casamiento, la camisa Classy es la que te va como anillo al dedo. Con esta camisa vas a estar 10 puntos en la ceremonia y también a las 4 a.m.",
+
+
+              "imagen": "IMG/camisas/camisa8.webp",
+              "imagenes":  [
+  
+                "IMG/camisas/camisa8.1.webp",
+                "IMG/camisas/camisa8.webp"
+                ],
+                "talles": ["S", "M", "L", "XL"]
+            }
+          ]
+        
+      },
+     
+      
+      {   
+      "nombre": "Remeras",
+      "productos": [
+        {
+          "id": 1,
+          "nombre": "Remera Mind",
+          "precio": 44000,
+          "descripcion": "Remera de corte boxy fit hecha con tela Jersey 20/1, 100% algodón. Estamos hablando la mejor calidad de tela que existe (posta).El Boxy es un corte copado que tiene el mismo largo que ancho.Paul, el modelo, mide 1,80 mts y usa talle L.",
+
+
+          "imagen": "IMG/remeras/remera1.webp",
+          "imagenes": [
+
+           "IMG/remeras/remera1.1.webp",
+           "IMG/remeras/remera1.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 2,
+          "nombre": "Remera Boxi Fit",
+          "precio": 36000,
+          "descripcion": "Remera básica de corte boxy fit confeccionada en Jersey pesado 20/1, 100% algodón, sanforizado y anti-encogimiento.El Boxy es un corte que tiene el mismo largo que ancho.El modelo, Paul, mide 1,80mts. y usa talle L. ", 
+
+          "imagen": "IMG/remeras/remera2.webp",
+          "imagenes":  [
+
+            "IMG/remeras/remera2.1.webp",
+            "IMG/remeras/remera2.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 3,
+          "nombre": "Remera Bleak",
+          "precio": 42600,
+          "descripcion": "Remera de corte oversize hecha con tela Jersey 20/1, 100% algodón. Teñida artesanalmente.Paul, el modelo, mide 1,80 mts y usa talle L.",
+
+
+          "imagen": "IMG/remeras/remera3.webp",
+          "imagenes":  [
+
+            "IMG/remeras/remera3.1.webp",
+            "IMG/remeras/remera3.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 4,
+          "nombre": "Remera Martini",
+          "precio": 36000,
+          "descripcion": "Remera de calce oversize hecha con tela Jersey 20/1, 100% algodón. Qué significa ésto? Que es una tela pesada y abrigada ideal para usar en invierno, te podés quedar en remera en el boliche perfectamente tirándote los prohibidos.", 
+
+
+          "imagen": "IMG/remeras/remera4.webp",
+          "imagenes":  [
+
+            "IMG/remeras/remera4.1.webp",
+            "IMG/remeras/remera4.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        
+          {
+            "id": 5,
+            "nombre": "Remera Silence",
+            "precio": 42000,
+            "descripcion": "Hecha de 50% algodón y 50% lino, la mejor combinación para enfrentar una salida, por su calce regular. Este verano la matás si o si.El modelo mide 1,77 mts y usa talle M ",
+
+            
+            "imagen": "IMG/remeras/remera5.webp",
+            "imagenes": [
+
+             "IMG/remeras/remera5.1.webp",
+             "IMG/remeras/remera5.2.webp"
+             ],
+             "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 6,
+            "nombre": "Remera Paradox",
+            "precio": 33000,
+            "descripcion": "Camisa hecha de fibrana con estampado y calce oversize. Nuestro modelo, Segundo, mide 1,77 mts. y usa talle M.contactanos para elegir el talle que mejor te vista ",
+
+
+            "imagen": "IMG/remeras/remera6.webp",
+            "imagenes":  [
+
+              "IMG/remeras/remera6.1.webp",
+              "IMG/remeras/remera6.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 7,
+            "nombre": "Remera Wide",
+            "precio": 28000,
+            "descripcion": "Camisa hecha de fibrana con estampado y calce oversize.El modelo, Segundo, mide 1,77 mts. y usa talle M.contactanos para elegir el talle que mejor te vista ",
+
+
+            "imagen": "IMG/remeras/remera7.webp",
+            "imagenes":  [
+
+              "IMG/remeras/remera7.1.webp",
+              "IMG/remeras/remera7.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          },
+          {
+            "id": 8,
+            "nombre": "Remera Nodle",
+            "precio": 35500,
+            "descripcion": "Camisa blanca confeccionada en polín con calce slim fit.Che, la gente se sigue casando? Ni idea, pero si tenés un casamiento, la camisa Classy es la que te va como anillo al dedo. Con esta camisa vas a estar 10 puntos en la ceremonia y también a las 4 a.m.",
+
+
+            "imagen": "IMG/remeras/remera8.webp",
+            "imagenes":  [
+
+              "IMG/remeras/remera8.1.webp",
+              "IMG/remeras/remera8.2.webp"
+              ],
+              "talles": ["S", "M", "L", "XL"]
+          }
+        ]
+      
+    },
+
+     
+    { 
+    "nombre": "Pantalones y jeans",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "BAGGI CYAN",
+        "precio": 88000,
+        "descripcion":"Pantalón baggy cargo confeccionado con denim 100% algodón. Tiene bolsillos adelante y atrás y bolsillos cargo con solapa en los laterales para llevar de todo. El baggy cyan es el típico pantalón que nunca falla, los clásicos son clásicos por algo.", 
+
+
+        "imagen": "IMG/pantalonesyjeans/pantalonyjeans1.webp",
+        "imagenes": [
+
+         "IMG/pantalonesyjeans/pantalonyjeans1.1.webp",
+         "IMG/pantalonesyjeans/pantalonyjeans1.2.webp"
+         ],
+         "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 2,
+        "nombre": "BAGGI IBIZA",
+        "precio": 75000,
+        "descripcion": "Pantalón baggi confeccionado en denim 100% algodón. El Baggi Ibiza es el típico pantalón que nunca falla, los clásicos son clásicos por algo. Tiene bolsillos adelante y atrás.",
+
+  
+        "imagen": "IMG/pantalonesyjeans/pantalonyjeans2.webp",
+        "imagenes":  [
+
+          "IMG/pantalonesyjeans/pantalonyjeans2.1.webp",
+          "IMG/pantalonesyjeans/pantalonyjeans2.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 3,
+        "nombre": "JOGGER CARGO",
+
+        "precio": 78600,
+        "descripcion": "Jogger confeccionado en tejido de algodón rústico. Tiene cintura elástica ajustable con cordón. ¿Sabés qué significa eso? que es lo más cómodo que vas a haber usado en tu vida, sin perder la onda.Además, tiene dos bolsillos con solapa a los costados.", 
+
+
+        "imagen": "IMG/pantalonesyjeans/pantalonyjeans3.webp",
+        "imagenes":  [
+
+          "IMG/pantalonesyjeans/pantalonyjeans3.1.webp",
+          "IMG/pantalonesyjeans/pantalonyjeans3.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 4,
+        "nombre": "PANTALON HERA",
+        "precio": 86600,
+        "descripcion": "Tu nuevo comodín amigo. Pantalón corte recto confeccionado en gabardina, 100% algodón. Tiene bolsillos cargo y costuras a contra tono.", 
+
+  
+        "imagen": "IMG/pantalonesyjeans/pantalonyjeans4.webp",
+        "imagenes":  [
+
+          "IMG/pantalonesyjeans/pantalonyjeans4.1.webp",
+          "IMG/pantalonesyjeans/pantalonyjeans4.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      
+        {
+          "id": 5,
+          "nombre": "BAGGI BENOIT",
+          "precio": 67000,
+          "descripcion": "Pantalón baggi confeccionado con denim 100% algodón. Si buscás fotos de Steve Jobs, vas a ver que siempre anda con un jean azul, así como con su icónico cuello de tortuga. Será que ponerse día tras día esos jeans azules le desbloqueaba una creatividad ",
+
+
+          "imagen": "IMG/pantalonesyjeans/pantalonyjeans5.webp",
+          "imagenes": [
+
+           "IMG/pantalonesyjeans/pantalonyjeans5.1.webp",
+           "IMG/pantalonesyjeans/pantalonyjeans5.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 6,
+          "nombre": "CARGO FORCE",
+          "precio": 88900,
+          "descripcion":"Jogger confeccionado en gabardina elastizada, composicion 98% algodón 2% elastano. ¿sabés qué significa eso? Que el sábado podés sacar los prohibidos en la joda con completa tranquilidad, porque el spandex se adapta a tu movimiento.",
+
+
+          "imagen": "IMG/pantalonesyjeans/pantalonyjeans6.webp",
+          "imagenes":  [
+
+            "IMG/pantalonesyjeans/pantalonyjeans6.1.webp",
+            "IMG/pantalonesyjeans/pantalonyjeans6.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 7,
+          "nombre": "PANTALON LILLE",
+          "precio": 60500,
+          "descripcion": "Pantalón confeccionado en Lino.  Tiene elástico en cintura y puños.con toda la honda y moda del momentocontactanos para elegir el talle que mejor te vista",
+
+
+          "imagen": "IMG/pantalonesyjeans/pantalonyjeans7.webp",
+          "imagenes":  [
+
+            "IMG/pantalonesyjeans/pantalonyjens7.1.webp",
+            "IMG/pantalonesyjeans/pantalonyjeans7.2.webp"
+
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 8,
+          "nombre": "JEANS KANSAS",
+          "precio": 46500,
+          "descripcion":"Jeans confeccionado en 98% algodón y 2%spandex.Calze slim, posee 4 bolsillos y  Cierre frontal con cremallera y botón.Tenés dudas del talle? En la última foto tenés toda la info!",
+
+          "imagen": "IMG/pantalonesyjeans/pantalonyjeans8.webp",
+          "imagenes":  [
+
+            "IMG/pantalonesyjeans/pantalonyjeans8.1.webp",
+            "IMG/pantalonesyjeans/pantalonyjeans8.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        }
+      ]
+    
+  },
+
+       
+  { 
+    "nombre": "Buzos",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "HOODIE HUSH",
+        "precio": 69000,
+        "descripcion":"Buzo boxy fit con capucha, confeccionado en friza, 100% poliéster. Tiene estampa en frente y dorso.Perfecto para ir a un cumpleaños, al after del laburo, o para la recibida de tu amigo, esos planes a los que querés caer bien vestido.",
+
+
+
+        "imagen": "IMG/buzos/buzos1.webp",
+        "imagenes": [
+
+         "IMG/buzos/buzos1.1.webp",
+         "IMG/buzos/buzos1.2.webp"
+         ],
+         "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 2,
+        "nombre": "HOODIE GOOD",
+        "precio": 78000,
+        "descripcion": "Al igual que uno de los alfajores más famosos de Argentina, podés encontrar este buzo en blanco o en negro. Perfecto para un cumpleaños, para el after de la empresa, o para la recibida de tu amigo, esos planes a los que querés caer bien vestido",
+  
+        "imagen": "IMG/buzos/buzos2.webp",
+        "imagenes":  [
+
+          "IMG/buzos/buzos2.1.webp",
+          "IMG/buzos/buzos2.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 3,
+        "nombre": "HOODIE SPEND TIME",
+
+        "precio": 65000,
+        "descripcion": "Buzo con bolsillo canguro y capucha, confeccionado en friza, 100% poliester. Tiene estampa en frente y dorso.Perfecto para ir a un cumpleaños, al after del laburo, o para la recibida de tu amigo, esos planes a los que querés caer bien vestido.",
+
+
+        "imagen": "IMG/buzos/buzos3.webp",
+        "imagenes":  [
+
+          "IMG/buzos/buzos3.1.webp",
+          "IMG/buzos/buzos3.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 4,
+        "nombre": "HOODIE ERROR 404",
+
+        "precio": 53200,
+        "descripcion": "Buzo oversize con bolsillo canguro y capucha, confeccionado en friza, 100% poliester. Tiene elásticos en los puños y en la cintura para ajustarlo. Estampa en el frente.Perfecto para ir a un cumpleaños, al after del laburo, o para la recibida de tu amigo.",
+  
+
+        "imagen": "IMG/buzos/buzos4.webp",
+        "imagenes":  [
+
+          "IMG/buzos/buzos4.1.webp",
+          "IMG/buzos/buzos4.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      
+        {
+          "id": 5,
+          "nombre": "BUZO LIMITS",
+          "precio": 69000,
+          "descripcion": "Buzo liso oversize confeccionado en friza, 100% poliester. Tiene bordado en el frente y cuello en ribb.",
+
+
+          "imagen": "IMG/buzos/buzos5.webp",
+          "imagenes": [
+
+           "IMG/buzos/buzos5.1.webp",
+           "IMG/buzos/5.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 6,
+          "nombre": "BUZO SHERPA",
+          "precio": 66900,
+          "descripcion":"Buzo de corderito soft con medio cierre. Bolsillos canguro y bomber al frente con cierre a contratono.contactanos para elegir el talle que mejor te vista",
+
+ 
+
+          "imagen": "IMG/buzos/buzos6.webp",
+          "imagenes":  [
+
+            "IMG/buzos/buzos6.1.webp",
+            "IMG/buzos/buzos6.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 7,
+          "nombre": "HOODIE AWAKE",
+          "precio": 68500,
+          "descripcion": "Buzo boxy fit con capucha, confeccionado en friza, 100% poliester. Tiene estampa en frente y dorso.",
+
+
+          "imagen": "IMG/buzos/buzos7.webp",
+          "imagenes":  [
+
+            "IMG/buzos/buzos7.1.webp",
+            "IMG/buzos/buzos7.2.webp"
+
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 8,
+          "nombre": "BUZO CAIMAN",
+          "precio": 45500,
+          "descripcion":"Buzo confeccionado en lino.  Composición 50% algodón 50% lino.El diseño posee capucha y bolsillo en el frente y en el dorso contactanos para elegir el talle que mejor te vista",
+
+
+          "imagen": "IMG/buzos/buzos8.webp",
+          "imagenes":  [
+
+            "IMG/buzos/buzos8.1.webp",
+            "IMG/buzos/buzos8.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        }
+      ]
+    
+  },
+
+   
+  { 
+    "nombre": "Campera",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "PUFFER OTTAWA",
+        "precio": 120000,
+        "descripcion":"Campera puffer sintética, ideal para tus looks de invierno. Tiene cierre frontal, bolsillos laterales y capucha.contactanos para elegir el talle que mejor te vista",
+ 
+
+
+        "imagen": "IMG/camperas/campera1.webp",
+        "imagenes": [
+
+         "IMG/camperas/campera1.1.webp",
+         "IMG/camperas/campera1.2.webp"
+         ],
+         "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 2,
+        "nombre": "CAMPERA DE JEAN CHOP",
+        "precio": 85000,
+        "descripcion": "Campera oversize confeccionada en denim teñida artesanalmente. Con bolsillos xl adelante y en los costados. Te entra hasta una birra (chequeado por nosotros).El modelo mide 1.84 y usa talle L.", 
+
+  
+        "imagen": "IMG/camperas/campera2.webp",
+        "imagenes":  [
+
+          "IMG/camperas/campera2.1.webp",
+          "IMG/camperas/campera2.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 3,
+        "nombre": "CAMPERA SEATTLE",
+
+        "precio": 35000,
+        "descripcion": "Esta campera tipo universitaria se vende sola. Está hecha con matelasse en el frente y dorso,  y en las mangas le mandamos friza para que sea más cómoda. Tiene dos bolsillos en el frente para que puedas llevar todo lo que necesitás.",
+
+
+        "imagen": "IMG/camperas/campera3.webp",
+        "imagenes":  [
+
+          "IMG/camperas/campera3.1.webp",
+          "IMG/camperas/campera3.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      {
+        "id": 4,
+        "nombre": "CAMPERA DE JEAN LILL",
+
+        "precio": 70000,
+        "descripcion": "Campera de gabardina negra, con broches a presión en el frente y en su bolsillo delantero.Los puños también tienen broches a presión, que permite un cierre fácil y seguro.El modelo mide 1,87mts y usa talle L.",
+
+
+        "imagen": "IMG/camperas/campera4.webp",
+        "imagenes":  [
+
+          "IMG/camperas/campera4.1.webp",
+          "IMG/camperas/campera4.2.webp"
+          ],
+          "talles": ["S", "M", "L", "XL"]
+      },
+      
+        {
+          "id": 5,
+          "nombre": "CAMPERA OSLO",
+          "precio": 59000,
+          "descripcion": "Campera de corderito sintetico forrada en su interior con jersey. Tiene cierre y capucha.El segundo modelo usa talle M.contactanos para elegir el talle que mejor te vista",
+
+
+
+
+          "imagen": "IMG/camperas/campera5.webp",
+          "imagenes": [
+
+           "IMG/camperas/campera5.1.webp",
+           "IMG/camperas/campera5.2.webp"
+           ],
+           "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 6,
+          "nombre": "CAMPERA JEAN CURRY",
+          "precio": 71000,
+          "descripcion":"Campera de jean confeccionada en 98% algodón y 2% spandex. Tiene un lavado nevado suave.El modelo mide 1.75 m y usa talle M.contactanos para elegir el talle que mejor te vista",
+
+
+
+          "imagen": "IMG/camperas/campera6.webp",
+          
+          "imagenes":  [
+
+            "IMG/camperas/campera6.1.webp",
+            "IMG/camperas/campera6.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 7,
+          "nombre": "CAMPERA AGNES",
+          "precio": 110000,
+          "descripcion": "Campera confeccionada en  100% poliéster.  Perfecto para este invierno, tiene botones y bolsillos en los costados.contactanos para elegir el talle que mejor te vista",
+
+
+          "imagen": "IMG/camperas/campera7.webp",
+          "imagenes":  [
+
+            "IMG/camperas/campera7.1.webp",
+            "IMG/camperas/campera7.2.webp"
+
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        },
+        {
+          "id": 8,
+          "nombre": "MICHIGAN",
+          "precio": 64500,
+          "descripcion":"Campera confeccionada en friza con puños, 100% poliester. posee cierre, capucha y bolsillos en el frente es super cómoda y abrigada. El modelo mide 1.80 m y usa talle M.",
+
+
+          "imagen": "IMG/camperas/campera8.webp",
+          "imagenes":  [
+
+            "IMG/camperas/campera8.1.webp",
+            "IMG/camperas/campera8.2.webp"
+            ],
+            "talles": ["S", "M", "L", "XL"]
+        }
+      ]
+    
+  }
+
+   
+    ]
+  }

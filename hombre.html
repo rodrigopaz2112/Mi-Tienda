@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIENDA</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    
+      <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">  -->
+      <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" /> -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hombre.css">
+  
+
+                   <!-- google fonts para el logo -->
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@1,700&display=swap" rel="stylesheet">
+   
+
+
+
+    
+</head>
+
+
+<body>
+    
+         
+                 <!-- BARRA DE NAVEGACION SCROLL -->
+
+
+ 
+    <header id="Header" >
+        
+        <div class="chakra-petch-bold-italic">  
+            <h1>LISANDRO</h1>
+          </div>
+        <input type="checkbox" id="menu">
+        <label for="menu">
+            <img src="" class="menu-icono" alt="">
+        </label>
+        <ul class="menu">
+            <li class="item" ><a href="index.html">Inicio</a></li>
+            <li class="item" ><a href="hombre.html">Hombre</a></li>
+            <li class="item" ><a href="mujer.html">Mujer</a></li>   
+            <li class="item" ><a href="accesorios.html">Acesorios</a></li>
+            <li class="item" ><a href="contacto.html">Contacto</a></li>
+            <li class="item" ><a href="nosotros.html">Nosotros</a></li>
+
+        </ul>
+
+    </header>
+
+
+
+
+
+
+
+    <label for="filtroCategorias">Filtrar por categoría:</label>
+    <select id="filtroCategorias">
+      <option value="todos">Todos</option>
+    </select>
+     <div class="titulo">
+    <h1>Catálogo de Ropa</h1>
+      </div>
+    <div id="catalogo">
+                    <!-- 
+        <div class="producto">Producto 1</div>
+        <div class="producto">Producto 2</div>
+        <div class="producto">Producto 3</div>
+        <div class="producto">Producto 4</div>
+        <div class="producto">Producto 5</div>
+                   -->
+    </div>
+
+              
+                 
+                                   
+    <div id="detallesProducto" class="detalles">
+     
+      
+      <p id="descripcion"></p>
+      <p id="precio"></p>
+      <p id="talles"></p>
+      <div id="imagenesAdicionales"></div>
+      <button id="btnVolver" style="display: none;">Volver al Catálogo</button> +Inicialmente oculto 
+      <a href="contacto.html" id="btnContactanos">Contáctanos</a> <!-- Botón de contacto -->
+    </div>
+                                          
+
+
+
+
+
+                
+
+
+    <!--  
+
+    <h1>Catálogo de Ropa</h1>
+    <div id="catalogo"></div>
+   
+    <div id="detallesProducto" class="detalles">
+      
+      
+      <p id="descripcion"></p>
+      <p id="precio"></p>
+      <p id="talles"></p>
+      <div id="imagenesAdicionales"></div>
+      
+      <button id="btnVolver" style="display: none;">Volver al Catálogo</button> <!-- Inicialmente oculto 
+    </div>
+
+                     -->
+    <style>
+             
+            /*          
+body {
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      margin: 170px;
+      padding-top: 90px;
+    }
+    .h1 {
+      text-align: center;
+      
+    }
+    .categoria {
+      margin: 20px 0;
+    }
+    .producto {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 10px;
+      display: inline-block;
+      width: 230px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .producto img {
+      max-width: 100%;
+      height: auto;
+    }
+    .detalles {
+      border: 1px solid #ccc;
+      padding: 20px;
+      margin-top: 20px;
+      display: none; * Inicialmente oculto *
+    }
+    .detalles img {
+      max-width: 1000px;
+      margin: 5px;
+      border-radius: 5px;
+    }
+
+    
+    #imagenesAdicionales img {
+    max-width: 300px; * Tamaño de las imágenes adicionales *
+    height: auto;
+    margin: 10px; * Espacio entre imágenes *
+    border-radius: 5px;
+    display: list-item;
+}
+
+
+  
+#descripcion, #precio   {
+    text-align: right; * Alinea el texto a la derecha *
+    margin-right: 0; * Ajusta el margen derecho para alineación *
+}
+
+#detallesProducto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; * Alinea los elementos al final (a la derecha) *
+}
+
+
+#descripcion {
+
+  text-align: justify;
+  
+  margin-left: 400px;
+}
+
+  
+#btnVolver {
+    margin-top: 220px; * Espacio arriba del botón *
+    align-self: center; * Centra el botón horizontalmente en el contenedor *
+    color: #cc0707;
+}
+
+
+
+
+  
+#filtroCategorias {
+  width: 200px; * Ancho del filtro *
+  height: 30px
+  margin-right: 100px; * Espacio entre el filtro y el catálogo *
+  margin-left: 900px;
+  
+}
+
+#catalogo {
+  flex-grow: 150; * Pertir que el catálogo ocupe el espacio restante *
+}
+
+.detalles {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-top: 20px;
+  display: none; * Inicialmente oculto *
+}
+
+.menu {
+  color: blue;
+}
+
+.item {
+  color: blue;
+}
+
+ 
+
+
+     
+   */
+
+
+
+
+    </style>
+
+
+
+    
+<footer class="footer">
+    
+
+
+     
+  <div class="footer-container">
+      <div class="footer-about">
+          <h3>Sobre Nosotros</h3>
+          <p>Somos una tienda de ropa que ofrece las últimas tendencias a precios accesibles.</p>
+      </div>
+      <div class="footer-links">
+          <h3>Navegación</h3>
+          <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="hombre.html">Hombre</a></li>
+              <li><a href="mujer.html">Mujer</a></li>
+              <li><a href="accesorios.html">Acesorios</a></li>
+              <li><a href="contacto.html">contacto</a></li>
+              
+              <li><a href="nosotros.html">Nosotros</a></li>
+          </ul>
+      </div>
+               
+      <div class="footer-contact">
+          <h3>Contacto</h3>
+          
+          <p>Email: paz.raulrodrigo34@gmail.com</p> 
+          <p>Tel: 0381-155517377</p>
+      </div>
+
+                     
+  </div>
+
+
+
+
+  <p>copyright© 2024-Todos los derechos reservados</p>
+
+
+
+</footer>
+
+
+
+
+     
+<div class="whatsapp-float">
+  <a href="https://wa.me/03815517377" target="_blank" title="Chatea con nosotros en WhatsApp">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+         
+       
+
+
+        <!-- <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"></script>  -->
+       <script src="script.js"></script>
+               
+
+
+   <script>
+
+     
+    var header = document.getElementById('Header');
+    header.style.backgroundColor = '#f5eef8';
+    window.addEventListener('scroll', () => {
+   
+       var scroll = window.scrollY
+   
+       if (scroll>10) {
+         header.style.backgroundColor = '#f5eef8 '
+           /* header.style.backgroundColor = '#0a0a0a' */
+   
+       } else {
+           header.style.backgroundColor = '#f5eef8'
+       }
+   
+   
+   
+   
+    } 
+   
+   
+   )
+
+
+
+   document.addEventListener('DOMContentLoaded', () => {
+  const catalogoDiv = document.getElementById('catalogo');
+  const detallesDiv = document.getElementById('detallesProducto');
+  const filtroCategorias = document.getElementById('filtroCategorias');
+
+  fetch('catalogo.json')
+    .then(response => response.json())
+    .then(data => {
+      // Agregar las categorías al filtro
+      data.categorias.forEach(categoria => {
+        const option = document.createElement('option');
+        option.value = categoria.nombre.toLowerCase();
+        option.textContent = categoria.nombre;
+        filtroCategorias.appendChild(option);
+      });
+
+      // Mostrar todos los productos al inicio
+      mostrarProductos(data.categorias);
+
+      // Agregar evento para filtrar productos
+      filtroCategorias.addEventListener('change', (event) => {
+        const categoriaSeleccionada = event.target.value;
+        if (categoriaSeleccionada === 'todos') {
+          mostrarProductos(data.categorias);
+        } else {
+          const categoriasFiltradas = data.categorias.filter(categoria => categoria.nombre.toLowerCase() === categoriaSeleccionada);
+          mostrarProductos(categoriasFiltradas);
+        }
+      });
+    })
+    .catch(error => console.error('Error al cargar el catálogo:', error));
+
+  function mostrarProductos(categorias) {
+    catalogoDiv.innerHTML = ''; // Limpiar el catálogo antes de mostrar
+    categorias.forEach(categoria => {
+      const categoriaDiv = document.createElement('div');
+      categoriaDiv.className = 'categoria';
+      categoriaDiv.innerHTML = `<h2>${categoria.nombre}</h2>`;
+      categoria.productos.forEach(producto => {
+        const productoDiv = document.createElement('div');
+        productoDiv.className = 'producto';
+        productoDiv.innerHTML = `
+          <img src="${producto.imagen}" alt="${producto.nombre}" class="imagen-producto" data-id="${producto.id}">
+          <h3>${producto.nombre}</h3>
+          <p>Precio: ${formatearPrecio(producto.precio)}</p> <!-- Aquí se muestra el precio en el formato deseado -->
+         
+        `;
+        // Agregar evento de clic a la imagen
+        productoDiv.addEventListener('click', () => {
+          mostrarDetalles(producto);
+        });
+        categoriaDiv.appendChild(productoDiv);
+      });
+      catalogoDiv.appendChild(categoriaDiv);
+    });
+  }
+
+  function formatearPrecio(precio) {
+    return precio.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' $';
+}
+
+
+
+  // La función mostrarDetalles permanece sin cambios
+
+   
+  function mostrarDetalles(producto) {
+    // Ocultar el catálogo
+    catalogoDiv.style.display = 'none';
+
+    // Mostrar los detalles del producto
+    detallesDiv.innerHTML = `
+      <h2>${producto.nombre}</h2>
+      <img src="${producto.imagen}" alt="${producto.nombre}" id="imgPrincipal" style="width: 300px;">
+      <p id="descripcion">${producto.descripcion}</p>
+        <p id="precio">Precio: ${formatearPrecio(producto.precio)}</p> <!-- Aquí se muestra el precio en el formato deseado -->
+     
+      <p id="talles">Talles: ${producto.talles.join(', ')}</p>
+      <div id="imagenesAdicionales">
+        ${producto.imagenes.map(imgUrl => `<img src="${imgUrl}" alt="${producto.nombre}">`).join('')}
+      </div>
+      <button id="btnVolver">Volver al Catálogo</button>
+       <a href="contacto.html" id="btnContactanos">Contáctanos</a> <!-- Botón de contacto -->
+    `;
+    
+    detallesDiv.style.display = 'block'; // Mostrar el contenedor de detalles
+
+    // Desplazar la vista a la parte superior de la página
+    window.scrollTo(0, 0);
+
+    // Agregar evento para volver al catálogo
+    document.getElementById('btnVolver').addEventListener('click', () => {
+      detallesDiv.style.display = 'none'; // Ocultar detalles
+      catalogoDiv.style.display = 'block'; // Mostrar catálogo
+
+      window.scrollTo(0, 0);
+    });
+  }
+});
+  
+
+
+
+
+
+                              /*
+
+  
+
+
+                   
+
+     document.addEventListener('DOMContentLoaded', () => {
+  const catalogoDiv = document.getElementById('catalogo');
+  const detallesDiv = document.getElementById('detallesProducto');
+
+  fetch('catalogo.json')
+    .then(response => response.json())
+    .then(data => {
+      data.categorias.forEach(categoria => {
+        const categoriaDiv = document.createElement('div');
+        categoriaDiv.className = 'categoria';
+        categoriaDiv.innerHTML = `<h2>${categoria.nombre}</h2>`;
+        
+        categoria.productos.forEach(producto => {
+          const productoDiv = document.createElement('div');
+          productoDiv.className = 'producto';
+          productoDiv.innerHTML = `
+            <img src="${producto.imagen}" alt="${producto.nombre}" class="imagen-producto" data-id="${producto.id}">
+            <h3>${producto.nombre}</h3>
+            <p>Precio: $${producto.precio.toFixed(2)}</p>
+          `;
+          
+          // Agregar evento de clic al producto
+          productoDiv.addEventListener('click', () => {
+            mostrarDetalles(producto);
+          });
+          
+          categoriaDiv.appendChild(productoDiv);
+        });
+        
+        catalogoDiv.appendChild(categoriaDiv);
+      });
+    })
+    .catch(error => console.error('Error al cargar el catálogo:', error));
+
+  function mostrarDetalles(producto) {
+    // Ocultar el catálogo
+    catalogoDiv.style.display = 'none';
+
+    // Mostrar los detalles del producto
+    detallesDiv.innerHTML = `
+      <h2>${producto.nombre}</h2>
+      <img src="${producto.imagen}" alt="${producto.nombre}" id="imgPrincipal" style="width: 200px;">
+      <p id="descripcion">${producto.descripcion}</p>
+      <p id="precio">Precio: $${producto.precio.toFixed(2)}</p>
+      <p id="talles">Talles: ${producto.talles.join(', ')}</p>
+      <div id="imagenesAdicionales">
+        ${producto.imagenes.map(imgUrl => `<img src="${imgUrl}" alt="${producto.nombre}">`).join('')}
+      </div>
+      <button id="btnVolver">Volver al Catálogo</button>
+    `;
+    
+    detallesDiv.style.display = 'block'; // Mostrar el contenedor de detalles
+
+    // Agregar evento para volver al catálogo
+    document.getElementById('btnVolver').addEventListener('click', () => {
+      detallesDiv.style.display = 'none'; // Ocultar detalles
+      catalogoDiv.style.display = 'block'; // Mostrar catálogo
+    });
+  }
+});
+
+                       */
+
+     /*
+
+       
+
+fetch('catalogo.json')
+    .then(response => response.json())
+    .then(data => {
+        const catalogoDiv = document.getElementById('catalogo');
+        const detallesDiv = document.getElementById('detallesProducto');
+
+        data.categorias.forEach(categoria => {
+            const categoriaDiv = document.createElement('div');
+            categoriaDiv.className = 'categoria';
+            categoriaDiv.innerHTML = `<h2>${categoria.nombre}</h2>`;
+
+            categoria.productos.forEach(producto => {
+                const productoDiv = document.createElement('div');
+                productoDiv.className = 'producto';
+                productoDiv.innerHTML = `
+                    <img src="${producto.imagen}" alt="${producto.nombre}" class="imagen-producto" data-id="${producto.id}">
+                    <h3>${producto.nombre}</h3>
+                    <p>Precio: $${producto.precio.toFixed(2)}</p>
+                `;
+
+                // Agregar evento de clic a la imagen
+                const img = productoDiv.querySelector('.imagen-producto');
+                img.addEventListener('click', () => {
+                    mostrarDetalles(producto);
+                });
+
+                categoriaDiv.appendChild(productoDiv);
+            });
+
+            catalogoDiv.appendChild(categoriaDiv);
+        });
+    })
+    .catch(error => console.error('Error al cargar el catálogo:', error));
+
+    function mostrarDetalles(producto) {
+    const catalogoDiv = document.getElementById('catalogo');
+    const detallesDiv = document.getElementById('detallesProducto');
+    
+    // Ocultar el catálogo
+    catalogoDiv.style.display = 'none';
+    
+    // Mostrar los detalles del producto
+    detallesDiv.innerHTML = `
+        <h2>${producto.nombre}</h2>
+        <img src="${producto.imagen}" alt="${producto.nombre}" style="width: 200px;">
+        <p>${producto.descripcion}</p>
+        <p>Precio: $${producto.precio.toFixed(2)}</p>
+        <button id="btnVolver">Volver al Catálogo</button>
+    `;
+    detallesDiv.style.display = 'block'; // Mostrar el contenedor de detalles
+    
+    // Agregar evento para volver al catálogo
+    document.getElementById('btnVolver').addEventListener('click', () => {
+        detallesDiv.style.display = 'none'; // Ocultar detalles
+        catalogoDiv.style.display = 'block'; // Mostrar catálogo
+    });
+}
+         */
+   
+
+
+    /*
+// Función para mostrar detalles del producto
+function mostrarDetalles(producto) {
+    const detallesDiv = document.getElementById('detallesProducto');
+    detallesDiv.innerHTML = `
+        <h2>${producto.nombre}</h2>
+        <img src="${producto.imagen}" alt="${producto.nombre}" style="width: 200px;">
+        <p>${producto.descripcion}</p>
+        <p>Precio: $${producto.precio.toFixed(2)}</p>
+    `;
+    detallesDiv.style.display = 'block'; // Mostrar el contenedor de detalles
+}
+*/
+
+
+
+   </script>
+
+
+</body>
+
+</html>
+    
+    
+  
